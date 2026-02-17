@@ -1,4 +1,4 @@
 a = 3
 b = 4
-suma = a+ b
+suma = a + b
 print(suma)
