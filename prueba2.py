@@ -1,1 +1,1 @@
-print("Otro ratico mas hasta las 5:30pm")
+print("Otro ratico mas hasta las 5:15pm")
